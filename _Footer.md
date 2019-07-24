@@ -12,3 +12,14 @@
 | session_token   | integer   | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+# Listings 
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| host_id     | integer   | not null, indexed     |
+| description | string    | not null              |
+| title       | string    | not null              |
+| price       | integer   | not null              |
+| max_guests  | integer   | not null              |
+| amenities   | text      | not null              |
+| location    | text      | not null              |
