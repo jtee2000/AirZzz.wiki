@@ -23,3 +23,33 @@
 | max_guests  | integer   | not null              |
 | amenities   | text      | not null              |
 | location    | text      | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* amenities - serialized to store object 
+* location - serialized to store object 
+# Comments 
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| body        | string    | not null              |
+| updated_at  | datetime  | not null              |
+| created_at  | datetime  | not null              |
+# Photos 
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| listing_id  | integer   | foreign key           |
+| user_id     | integer   | foreign key           |
+| photo_url   | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+# Rentals 
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| listing_id  | integer   | not null, foreign key |
+| start_date  | date      | not null              |
+| end_date    | date      | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
