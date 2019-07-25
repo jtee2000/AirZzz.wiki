@@ -27,11 +27,12 @@
 | updated_at  | datetime  | not null              |
 * amenities - serialized to store object 
 * location - serialized to store object 
-# Comments 
+# Reviews 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
+| listing_id  | integer   | not null, foreign key |
 | body        | string    | not null              |
 | updated_at  | datetime  | not null              |
 | created_at  | datetime  | not null              |
