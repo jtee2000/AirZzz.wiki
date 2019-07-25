@@ -1,0 +1,89 @@
+{
+    entities: {
+        listings: {
+            1: {
+                id: 1, 
+                host_id: 2, 
+                description: "A very cozy dorm!", 
+                title: "The Sunrise", 
+                price: 450, 
+                max_guests: 5, 
+                amenities: {hairdryer: true, wifi: true, etc.},
+                location: {address: "4 Sunshine Street", state: "NY", etc.},
+            },
+            2: {
+                id: 2, 
+                host_id: 2, 
+                description: "A dark scary place!", 
+                title: "The Darkness", 
+                price: 100, 
+                max_guests: 2, 
+                amenities: {hairdryer: false, wifi: false, etc.},
+                location: {address: "3 Dark Street", state: "ID", etc.},
+            }
+        },
+        users: {
+            2: {
+                id: 2, 
+                email: "orangeyougladyouaint@banana.com",
+                listingsIds: [1, 2], 
+            },
+            3: {
+                id: 3, 
+                email: "helloworld@youareawesome.org",
+                listingIds: [],
+            }
+        },
+        comments: {
+            1: {
+                id: 1, 
+                user_id: 2, 
+                lisitng_id: 1,
+                body: "Was a great place to stay! Strong recommend!"
+            },
+            2: {
+                id: 2, 
+                user_id: 2, 
+                lisitng_id: 2,
+                body: "Absolutely terrible!! 0 stars" 
+            },
+            3: {
+                id: 3, 
+                user_id: 3, 
+                lisitng_id: 1,
+                body: "It was alright. Not amazing"
+            }
+            4: {
+                id: 4, 
+                user_id: 3, 
+                lisitng_id: 2,
+                body: "Loved it!" 
+            }
+        },
+        rentals: {
+            id: 1 {
+                id: 1, 
+                user_id: 2,
+                listing_id: 1, 
+                start_date: 07/25/2019, 
+                end_date: 7/30/2019,
+            }
+            id: 2 {
+                id: 2, 
+                user_id: 3, 
+                listing_id: 2, 
+                start_date: 08/18/2019, 
+                end_date: 09/01/2019,
+            }
+        },
+        errors: {
+            login: ["Enter a valid email"],
+            password_blank: ["Password is required"], 
+            password_min: ["Your password must be at least 8 characters. Please try again."],
+            password_incorrect: ["The password you entered is incorrect. Try again, or choose another login option."],
+            email_invalid: ["Enter a valid email"],
+            email_incorrect: ["There isn’t an account associated with this email address. Please try another email."],
+        }, 
+        session: { currentUserId: 2 }
+    }
+}
