@@ -40,6 +40,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
 | listing_id  | integer   | not null, foreign key |
 | start_date  | date      | not null              |
 | end_date    | date      | not null              |
