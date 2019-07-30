@@ -12,6 +12,7 @@
 | session_token   | integer   | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+validations: cannot contain name or email address, at least 8 characters, contains number or symbol
 # Listings 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
